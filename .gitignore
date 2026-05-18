@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+*.pth
+checkpoints/
+data/processed/
+.DS_Store
+venv/
+env/
+__init__.py__pycache__/
+*.pyc
+*.pth
+checkpoints/
+data/processed/
+venv/
+*.ipynb_checkpoints
+data/
